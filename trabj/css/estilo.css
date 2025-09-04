@@ -1,0 +1,64 @@
+.caja-flex{
+    background-color: aquamarine;
+    padding: 7px;
+    border-style: solid;
+    display: flex;
+    flex-direction: row;
+    /*row-reverse hace que las filas comiencen desde el final ademas hac que se enumere desde el 5 al 1
+        literalmente lo al revez de lo normal
+    */
+    flex-wrap: wrap;
+    /*cuando wrap esta activado hasata las cajas se pueden poner hacia abajo para no colapasar la caja padre
+        con reverse hasta hace que las cajas se cayan hacia arrriba
+    */
+    height: 500px;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    /*ayuda a acomodar los elementos de maner horizontal*/
+}
+/*a esto se le llama caja flexible*/
+.caja-flex .caja-hijo{
+    background-color: yellow;
+    margin: 5px;
+    border: 5px;
+    border-style: solid;
+    font-size: 30px;
+}
+*{
+    margin: 5px;
+}
+.cajapri{
+    background-color: whitesmoke;
+    padding: 10px;
+    font-size: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr 1fr ;
+}
+.hijo1{
+    color: aliceblue;
+    background-color: black;
+    grid-column: 1/4;
+}
+.hijo2{
+    background-color: red ;
+    grid-row: 2/5;
+}
+.hijo3{
+    background-color: yellow;
+    grid-row: 2/4;
+}
+.hijo4{
+    background-color: darkcyan;
+   
+}
+.hijo5{
+    background-color: darkgray;
+    grid-column: 3/4;
+    grid-row: 3/4;
+}
+.hijo6{
+    background-color: violet;
+    grid-column: 2/4;
+    grid-row: 4/5;
+}
